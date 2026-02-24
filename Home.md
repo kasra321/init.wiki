@@ -3,11 +3,12 @@ title: Home
 description: Landing page for the init project wiki
 tags:
   - overview
+created: "2025-02-23"
 ---
 
 # Welcome
 
-This is the **init** project wiki.
+Project blueprint with Claude Code, MCP servers, and Obsidian-powered wiki.
 
 ## Pages
 
