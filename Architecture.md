@@ -1,3 +1,10 @@
+---
+title: Architecture
+description: Overview of project structure and design decisions
+tags:
+  - architecture
+---
+
 # Architecture
 
 ## Project Structure

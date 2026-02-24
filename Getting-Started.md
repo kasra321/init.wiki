@@ -1,3 +1,10 @@
+---
+title: Getting Started
+description: Setup instructions and first steps for the init project
+tags:
+  - setup
+---
+
 # Getting Started
 
 ## Prerequisites

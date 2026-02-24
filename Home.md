@@ -1,3 +1,10 @@
+---
+title: Home
+description: Landing page for the init project wiki
+tags:
+  - overview
+---
+
 # Welcome
 
 This is the **init** project wiki.

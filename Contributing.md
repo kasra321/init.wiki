@@ -1,3 +1,10 @@
+---
+title: Contributing
+description: Guidelines for editing the wiki and project conventions
+tags:
+  - contributing
+---
+
 # Contributing
 
 ## Wiki Edits
